@@ -1,0 +1,14 @@
+n=int(input("Enter a n value"))
+print("Enter the values")
+l=[]
+for i in range(n):
+    x=int(input("Enter num"))
+    l.append(x)
+
+target=int(input("Enter a target value"))
+count=0
+for j in range(len(l)):
+    for k in range(j+2,len(l)):
+        if l[j]+l[k]==target:
+            count+=1
+print(count)
