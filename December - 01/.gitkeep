@@ -2,7 +2,7 @@ n=int(input("Enter a n value"))
 print("Enter the values")
 l=[]
 for i in range(n):
-    x=int(input("Enter num"))
+    x=int(input())
     l.append(x)
 
 target=int(input("Enter a target value"))
