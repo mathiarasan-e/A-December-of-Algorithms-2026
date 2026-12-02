@@ -1,0 +1,21 @@
+n1=int(input("Enter number of values for l1"))
+n2=int(input("Enter number of values for l2"))
+l1=[]
+l2=[]
+print("Enter values for l1")
+for i in range(n1):
+    x=int(input())
+    l1.append(x)
+
+print("Enter values for l2")
+for j in range(n2):
+    y=int(input())
+    l2.append(y)
+
+l3=list(set(l1)|set(l2))
+l3.sort()
+
+target=int(input("Enter your target position"))
+
+print(l3[target-1])
+
