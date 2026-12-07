@@ -1,0 +1,11 @@
+n=int(input("Enter n value"))
+l1=[]
+for i in range(n):
+    x=int(input())
+    l1.append(x)
+l2=[]
+total=0
+for j in l1:
+   total+=j
+   l2.append(total)
+print(l2)
