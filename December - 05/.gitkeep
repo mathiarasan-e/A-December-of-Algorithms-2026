@@ -1,0 +1,20 @@
+n=int(input("Enter n value"))
+l1=[]
+for i in range(n):
+    x=int(input())
+    l1.append(x)
+
+t=int(input("Enter target"))
+d=int(input("Enter distance"))
+
+found=False
+for j in range(n):
+    for i in range(j):
+        if j-i>=d and l1[i]+l1[j]==t:
+            print(i,j)
+            found=True
+            break
+    if found:
+        break
+if not found:
+    print(-1,-1)
