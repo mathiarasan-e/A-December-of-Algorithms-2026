@@ -1,4 +1,4 @@
-pw=input("Enter password")
+pw=input()
 x="".join(pw)
 pass1=""
 for i in x:
