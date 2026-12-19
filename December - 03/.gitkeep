@@ -1,5 +1,5 @@
 dict1={"I":1,"V":5,"X":10,"L":50,"C":100,"D":500,"M":1000}
-n=input("Enter Roman letters")
+n=input()
 n=n.upper().strip()
 total=0
 for i in range(len(n)):
@@ -10,5 +10,4 @@ for i in range(len(n)):
         total+=value
 
 x=[int(j) for j in str(total)]
-print(total)
-print(sum(x))
+print(total,sum(x))
